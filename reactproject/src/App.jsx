@@ -8,8 +8,8 @@ import {
   useParams,
 } from "react-router";
 import { ColorGame } from "./pages/ColorGame";
-import { Home } from "./pages/Home"; 
-import { MovieList } from "./pages/MocdvieList";
+import { Home } from "./pages/Home";
+import { MovieList } from "./pages/MovieList";
 import { NotFound } from "./pages/NotFound";
 import "./styles.css";
 import { UserList } from "./pages/UserList";
@@ -23,8 +23,8 @@ import Typography from "@mui/material/Typography";
 import Button from "@mui/material/Button";
 import IconButton from "@mui/material/IconButton";
 import MenuIcon from "@mui/icons-material/Menu";
-import { EditMovie } from "./pages/EditMovie";
-
+import { EditMovie } from "./EditMovie";
+// import { EditMovie } from "./pages/EditMovie";
 
 export default function App() {
   const navigate = useNavigate();

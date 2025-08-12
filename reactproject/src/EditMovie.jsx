@@ -1,9 +1,8 @@
-import { use, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 
 import CircularProgress from "@mui/material/CircularProgress";
 import { useParams } from "react-router";
 
-import AddIcon from "@mui/icons-material/Add";
 import Button from "@mui/material/Button";
 import TextField from "@mui/material/TextField";
 import { useNavigate } from "react-router";
@@ -25,7 +24,7 @@ export function EditMovie() {
 
     try {
       const response = await fetch(
-        "https://6402db84f61d96ac487212a6.mockapi.io/movies/" + id
+        "https://68959266039a1a2b288f8912.mockapi.io/movies/" + id
       );
       const data = await response.json();
 
@@ -86,7 +85,7 @@ export function EditMovieForm({ movie }) {
     // 3. Headers - JSON
 
     const response = await fetch(
-      `https://6402db84f61d96ac487212a6.mockapi.io/movies/${movie.id}`,
+      `https://68959266039a1a2b288f8912.mockapi.io/movie/${movie.id}`,
       {
         method: "PUT",
         body: JSON.stringify(updatedMovie),
