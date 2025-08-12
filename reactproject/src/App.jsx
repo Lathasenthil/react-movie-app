@@ -9,7 +9,7 @@ import {
 } from "react-router";
 import { ColorGame } from "./pages/ColorGame";
 import { Home } from "./pages/Home"; 
-import { MovieList } from "./pages/MovieList";
+import { MovieList } from "./pages/MocdvieList";
 import { NotFound } from "./pages/NotFound";
 import "./styles.css";
 import { UserList } from "./pages/UserList";
